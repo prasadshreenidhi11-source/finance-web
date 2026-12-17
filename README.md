@@ -1,17 +1,41 @@
-# React + Vite
+# Finance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Track accounts, investments, goals and net worth in one place.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_site-2ea44f?style=for-the-badge)](https://finance-web-two-rouge.vercel.app) ![Stack](https://img.shields.io/badge/Built_with-React-61DAFB?style=for-the-badge)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Preview
 
-## React Compiler
+<img width="1822" height="1020" alt="Finance Dashboard hero section" src="https://github.com/user-attachments/assets/7f1010e6-8a2f-41b6-a37f-0549c7f5e85c" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About
 
-## Expanding the ESLint configuration
+A personal finance web app with a dashboard and dedicated pages for money management.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-<img width="1822" height="1020" alt="image" src="https://github.com/user-attachments/assets/7f1010e6-8a2f-41b6-a37f-0549c7f5e85c" />
+## Features
+
+- Login, sign up, password reset and social sign-in
+- Accounts, portfolio, insights and reports pages
+- Savings goals with a plan builder
+- Light and dark theme; demo data saved in the browser
+
+## Tech stack
+
+React · Vite · React Router · Firebase Auth
+
+## Run it locally
+
+Requires Node.js 20 or newer.
+
+```bash
+git clone https://github.com/prasadshreenidhi11-source/finance-web.git
+cd finance-web
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173.
+
+## Author
+
+**Shreenidhi Prasad** · [GitHub](https://github.com/prasadshreenidhi11-source)
